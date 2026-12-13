@@ -1,8 +1,8 @@
 # Multi-Domain Transient & Grid-Forming Control Benchmark on the WSCC 9-Bus System
 
+
 A reproducible multi-domain electromagnetic transient (EMT) and phasor-domain benchmark comparing **Grid-Following (GFL)** and **Grid-Forming (GFM)** inverter topologies against a conventional synchronous-generator baseline on the standard **WSCC 9-bus** network. The suite evaluates four operating contingencies (`S1`–`S4`)—including weak-grid loss-of-synchronism verification across solver timesteps ($50\ \mu\text{s}$ vs. $25\ \mu\text{s}$)—and a **32-point decoupled $(H, D)$ sensitivity sweep**.
 
----
 
 ## Key Highlights
 
@@ -137,7 +137,26 @@ final-year-project/
 ├── startup.m                                   # Configures paths & isolates _sim_cache/
 ├── CITATION.cff                                # Native GitHub citation widget metadata
 └── LICENSE                                     # MIT License
+```
 
+---
+
+## Reproducibility & Quick Start
+
+```matlab
+git clone [https://github.com/sumitkarki-ee/final-year-project.git](https://github.com/sumitkarki-ee/final-year-project.git)
+cd('Final-year-project');
+startup
+demo_all
+wscc9.plotAll10KPIs();
+runtests('tests')
+```
+
+---
+
+## Citation
+
+```bibtex
 @misc{karki2026wscc9gfm,
   author       = {Karki, Sumit},
   title        = {Multi-Domain Transient and Grid-Forming Control Benchmark on the WSCC 9-Bus System},
@@ -145,11 +164,4 @@ final-year-project/
   howpublished = {\url{[https://github.com/sumitkarki-ee/final-year-project](https://github.com/sumitkarki-ee/final-year-project)}},
   note         = {MATLAB/Simulink EMT and Phasor Benchmark Suite}
 }
-
-@misc{karki2026wscc9gfm,
-  author       = {Karki, Sumit},
-  title        = {Multi-Domain Transient and Grid-Forming Control Benchmark on the WSCC 9-Bus System},
-  year         = {2026},
-  howpublished = {\url{[https://github.com/sumitkarki-ee/final-year-project](https://github.com/sumitkarki-ee/final-year-project)}},
-  note         = {MATLAB/Simulink EMT and Phasor Benchmark Suite}
-}
+```
