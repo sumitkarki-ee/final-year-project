@@ -1,15 +1,6 @@
 # Multi-Domain Transient & Grid-Forming Control Benchmark on the WSCC 9-Bus System
 
-[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=Rajubahardar/BE---Final-year-project)
-[![MATLAB CI](https://github.com/Rajubahardar/BE---Final-year-project/actions/workflows/ci.yml/badge.svg)](https://github.com/Rajubahardar/BE---Final-year-project/actions/workflows/ci.yml)
-[![Interactive Dashboard](https://img.shields.io/badge/Dashboard-Interactive%20KPI%20Explorer-38BDF8?logo=plotly&logoColor=white)](https://rajubahardar.github.io/BE---Final-year-project/dashboard/)
-[![Test System](https://img.shields.io/badge/Benchmark-WSCC%209--Bus%20(60%20Hz)-2E7D32)](#system-architecture--models)
-[![Solver](https://img.shields.io/badge/Fixed--Step%20ode4-50%20%C2%B5s%20%2F%2025%20%C2%B5s-6A1B9A)](#reproducibility--quick-start)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
 A reproducible multi-domain electromagnetic transient (EMT) and phasor-domain benchmark comparing **Grid-Following (GFL)** and **Grid-Forming (GFM)** inverter topologies against a conventional synchronous-generator baseline on the standard **WSCC 9-bus** network. The suite evaluates four operating contingencies (`S1`–`S4`)—including weak-grid loss-of-synchronism verification across solver timesteps ($50\ \mu\text{s}$ vs. $25\ \mu\text{s}$)—and a **32-point decoupled $(H, D)$ sensitivity sweep**.
-
-> **Explore Live:** Launch the **[Interactive Benchmark Dashboard](https://rajubahardar.github.io/BE---Final-year-project/dashboard/)** in your browser (dynamically driven by `results/*.csv`) or click **Open in MATLAB Online** above to run the test suite and plotting tools without local installation.
 
 ---
 
@@ -124,7 +115,7 @@ $$K_v\,\frac{d(M_f i_f)}{dt} = Q_{\text{set}} - Q + D_q(V_{n,\text{peak}} - \lve
 ## Repository Structure
 
 ```text
-BE---Final-year-project/
+final-year-project/
 ├── .github/workflows/ci.yml                    # Automated MATLAB unit tests on every push
 ├── +wscc9/                                     # Namespaced MATLAB package with docstrings
 │   ├── loadBenchmarkData.m                     # Validated CSV dataset loader
@@ -146,31 +137,19 @@ BE---Final-year-project/
 ├── startup.m                                   # Configures paths & isolates _sim_cache/
 ├── CITATION.cff                                # Native GitHub citation widget metadata
 └── LICENSE                                     # MIT License
-```
 
----
-
-## Reproducibility & Quick Start
-
-```matlab
-git clone [https://github.com/Rajubahardar/BE---Final-year-project.git](https://github.com/Rajubahardar/BE---Final-year-project.git)
-cd('BE---Final-year-project');
-startup
-demo_all
-wscc9.plotAll10KPIs();
-runtests('tests')
-```
-
----
-
-## Citation
-
-```bibtex
-@misc{bahardar2026wscc9gfm,
-  author       = {Bahardar, Raju},
+@misc{karki2026wscc9gfm,
+  author       = {Karki, Sumit},
   title        = {Multi-Domain Transient and Grid-Forming Control Benchmark on the WSCC 9-Bus System},
   year         = {2026},
-  howpublished = {\url{[https://github.com/Rajubahardar/BE---Final-year-project](https://github.com/Rajubahardar/BE---Final-year-project)}},
+  howpublished = {\url{[https://github.com/sumitkarki-ee/final-year-project](https://github.com/sumitkarki-ee/final-year-project)}},
   note         = {MATLAB/Simulink EMT and Phasor Benchmark Suite}
 }
-```
+
+@misc{karki2026wscc9gfm,
+  author       = {Karki, Sumit},
+  title        = {Multi-Domain Transient and Grid-Forming Control Benchmark on the WSCC 9-Bus System},
+  year         = {2026},
+  howpublished = {\url{[https://github.com/sumitkarki-ee/final-year-project](https://github.com/sumitkarki-ee/final-year-project)}},
+  note         = {MATLAB/Simulink EMT and Phasor Benchmark Suite}
+}
