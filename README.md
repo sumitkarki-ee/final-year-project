@@ -1,5 +1,11 @@
 # Multi-Domain Transient & Grid-Forming Control Benchmark on the WSCC 9-Bus System
 
+![Network](https://img.shields.io/badge/Network-WSCC%209--Bus-2E7D32)
+![Grid Freq](https://img.shields.io/badge/Frequency-60%20Hz-1565C0)
+![Base Rating](https://img.shields.io/badge/Base%20Rating-11%20%2F%20100%20MVA-6A1B9A)
+![Timestep](https://img.shields.io/badge/Solver%20ode4-50%20%7C%2025%20%C2%B5s-00838F)
+![Scenarios](https://img.shields.io/badge/Contingencies-S1--S4%20(4%20Cases)-EF6C00)
+![Sensitivity](https://img.shields.io/badge/Sweep-32--Point%20(H%2C%20D)-283593)
 
 A reproducible multi-domain electromagnetic transient (EMT) and phasor-domain benchmark comparing **Grid-Following (GFL)** and **Grid-Forming (GFM)** inverter topologies against a conventional synchronous-generator baseline on the standard **WSCC 9-bus** network. The suite evaluates four operating contingencies (`S1`–`S4`)—including weak-grid loss-of-synchronism verification across solver timesteps ($50\ \mu\text{s}$ vs. $25\ \mu\text{s}$)—and a **32-point decoupled $(H, D)$ sensitivity sweep**.
 
